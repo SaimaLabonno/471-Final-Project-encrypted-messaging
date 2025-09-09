@@ -1,0 +1,8 @@
+react
+react-dom
+react-router-dom
+axios
+socket.io-client
+tailwindcss
+@heroicons/react
+dotenv
